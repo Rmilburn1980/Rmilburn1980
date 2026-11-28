@@ -35,6 +35,7 @@ Certificates can be checked on [LinkedIn](https://www.linkedin.com/in/richard-mi
 
 | Start here | For |
 | --- | --- |
+| [A week on Line 1](https://rmilburn1980.github.io/week-on-line-1.html) | Everyone: a two-minute worked example through the tools |
 | [SQCDP dashboard](https://rmilburn1980.github.io/sqcdp-dashboard/) | Operations Manager |
 | [DMAIC and first pass yield board](https://rmilburn1980.github.io/dmaic-fpy-dashboard.html) | Continuous Improvement |
 | [Skills matrix](https://rmilburn1980.github.io/skills-matrix-dashboard.html) | People development |
