@@ -33,7 +33,7 @@ Certificates can be checked on [LinkedIn](https://www.linkedin.com/in/richard-mi
 
 ## What I build
 
-34 working tools and dashboards, each a single HTML page that runs in your browser. Gaps are shown, example data is labelled, and every figure names its source.
+36 working tools and dashboards, each a single HTML page that runs in your browser. Gaps are shown, example data is labelled, every figure names its source, and each tool keeps a tamper-evident change log. The calculations are tested in a [validation record](https://rmilburn1980.github.io/validation.html).
 
 | Start here | For |
 | --- | --- |
@@ -43,6 +43,7 @@ Certificates can be checked on [LinkedIn](https://www.linkedin.com/in/richard-mi
 | [Skills matrix](https://rmilburn1980.github.io/skills-matrix-dashboard.html) | People development |
 | [EHS readiness dashboard](https://rmilburn1980.github.io/ehs-dashboard/) | EHS and Production Supervisor |
 | [Line balancing tool](https://rmilburn1980.github.io/line-balancing.html) | Production |
+| [Nonconforming output register](https://rmilburn1980.github.io/ncr-register.html) | Quality, ISO 9001 clause 8.7 |
 
 ## AI skills
 
