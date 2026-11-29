@@ -4,6 +4,8 @@
 
 **Operations, Lean and EHS. I get results by developing people.**
 
+*Helping you build a better tomorrow.*
+
 **Open to work, available now, North East England:** Operations Manager, Continuous Improvement, and EHS or Production Supervisor roles.
 
 Former Cell Leader of 29 people across 260 processes at Erwin Hymer Group UK, after 21 years in caravan manufacturing. Based in Consett, County Durham.
